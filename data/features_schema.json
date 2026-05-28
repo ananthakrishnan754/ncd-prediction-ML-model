@@ -1,0 +1,47 @@
+{
+  "n_samples": 10000,
+  "target_variables": [
+    "has_diabetes",
+    "has_hypertension"
+  ],
+  "feature_columns": [
+    "age",
+    "gender",
+    "bmi",
+    "waist_cm",
+    "family_history_diabetes",
+    "family_history_hypertension",
+    "physical_activity_days_per_week",
+    "diet_score",
+    "salt_intake",
+    "smoking",
+    "alcohol",
+    "resting_hr",
+    "sleep_hours"
+  ],
+  "categorical_features": [
+    "gender",
+    "family_history_diabetes",
+    "family_history_hypertension",
+    "smoking",
+    "alcohol"
+  ],
+  "continuous_features": [
+    "age",
+    "bmi",
+    "waist_cm",
+    "physical_activity_days_per_week",
+    "diet_score",
+    "salt_intake",
+    "resting_hr",
+    "sleep_hours"
+  ],
+  "target_prevalence_pct": {
+    "has_diabetes": 19.8,
+    "has_hypertension": 28.0
+  },
+  "calibrated_intercepts": {
+    "diabetes": -1.1719,
+    "hypertension": -2.168
+  }
+}

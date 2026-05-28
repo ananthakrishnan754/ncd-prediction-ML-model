@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated data (regenerate with python data/generate_synthetic_data.py)
+*.parquet
+
+# Local test DB
+test_ncd.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes
+pgdata/
+
+# Test cache
+.pytest_cache/
+
+# Screenshot utility script (not part of the app)
+take_screenshots.py
+
+# Old single-model artifacts (v1, replaced by multi-target v2)
+models/model_v1.pkl
+models/scaler.pkl
+models/shap_explainer.pkl
+models/shap_report.html
